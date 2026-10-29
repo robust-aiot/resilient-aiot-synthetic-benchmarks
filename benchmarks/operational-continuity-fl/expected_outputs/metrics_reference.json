@@ -1,0 +1,17 @@
+{
+  "auc_gap_baseline_minus_faulty": 0.0009,
+  "baseline": {
+    "final_auc_mean": 0.9221,
+    "final_auc_std": 0.0101,
+    "round_completion_rate": 1.0
+  },
+  "faulty": {
+    "final_auc_mean": 0.9212,
+    "final_auc_std": 0.0103,
+    "round_completion_rate_mean": 0.93,
+    "round_completion_rate_std": 0.0245,
+    "rounds_skipped_mean": 1.4
+  },
+  "n_repetitions": 5,
+  "n_rounds": 20
+}

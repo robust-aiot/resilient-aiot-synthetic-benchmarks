@@ -1,0 +1,19 @@
+{
+  "clean_chain": {
+    "first_flagged_seq": null,
+    "flagged_seq_count": 0,
+    "problem_count": 0
+  },
+  "n_events": 200,
+  "naive_tamper": {
+    "first_flagged_seq": 137,
+    "flagged_seq_count": 1,
+    "problem_count": 1
+  },
+  "sophisticated_tamper": {
+    "first_flagged_seq": 138,
+    "flagged_seq_count": 1,
+    "problem_count": 1
+  },
+  "tamper_injected_at_seq": 137
+}

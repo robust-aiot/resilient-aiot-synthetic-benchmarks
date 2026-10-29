@@ -1,0 +1,21 @@
+# Synthetic data-sovereignty audit configuration.
+#
+# All counts and rates here are illustrative defaults, not a reproduction
+# of any real deployment's key hierarchy, secret count, or audit result.
+# Cluster labels are generic placeholders (cluster-A/B/C), not real names.
+
+seed: 47
+
+clusters:
+  cluster_labels: ["cluster-A", "cluster-B", "cluster-C"]
+
+secrets:
+  n_secrets: 150
+
+manifests:
+  n_manifests: 400
+  credential_bearing_rate: 0.35    # fraction of manifests that carry a credential/secret at all
+  # Small illustrative chance a credential-bearing manifest falls outside
+  # the encryption policy's file-path scope and is therefore committed
+  # as plaintext -- the failure mode this audit is designed to catch.
+  policy_scope_gap_rate: 0.01

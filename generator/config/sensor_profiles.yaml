@@ -1,0 +1,73 @@
+# Synthetic sensor profile configuration.
+#
+# Each entry under sensor_classes defines the statistical model for one
+# GENERIC sensor class / "metric" (not a real device model or vendor) --
+# the key becomes the `metric` field in generated readings, matching the
+# reference architecture's sensor-ingest-pipeline-workflow.md illustrative
+# payload. Values are illustrative indoor-climate / occupancy-proxy ranges
+# to adapt, not a deployment spec. See ../generate_sensor_data.py for the
+# model this config drives, and ../../DATA_STATEMENT.md for why everything
+# here is synthetic.
+
+seed: 42
+
+site:
+  site_id: "site-A"            # generic placeholder site identifier (RFC-style example, not a real address)
+
+sampling:
+  interval_minutes: 15
+  duration_days: 7
+
+sensor_classes:
+  temperature:
+    unit: "degC"
+    count: 2                   # number of independent streams of this class at this site
+    base_value: 21.0           # illustrative indoor baseline
+    diurnal_amplitude: 2.0     # +/- swing over one diurnal_period_hours cycle
+    diurnal_period_hours: 24
+    noise_std: 0.3
+    value_min: 15.0
+    value_max: 28.0
+    anomaly_rate: 0.01         # fraction of samples flagged as synthetic anomalies
+    anomaly_magnitude: 6.0     # added/subtracted on an anomalous sample
+
+  humidity:
+    unit: "pct_rh"
+    count: 2
+    base_value: 45.0
+    diurnal_amplitude: 8.0
+    diurnal_period_hours: 24
+    noise_std: 2.0
+    value_min: 20.0
+    value_max: 70.0
+    anomaly_rate: 0.01
+    anomaly_magnitude: 20.0
+
+  presence_proxy:
+    # A generic occupancy-adjacent activity index, NOT raw motion/PIR
+    # counts and not tied to any real household. 0 = no activity signal,
+    # 1 = maximum activity signal.
+    unit: "activity_index_0_1"
+    count: 1
+    base_value: 0.3
+    diurnal_amplitude: 0.3
+    diurnal_period_hours: 24
+    noise_std: 0.05
+    value_min: 0.0
+    value_max: 1.0
+    anomaly_rate: 0.005
+    anomaly_magnitude: 0.5
+
+  co2_proxy:
+    # An illustrative index in ppm-like units, not a calibrated
+    # reading from any specific sensor part number.
+    unit: "ppm_index"
+    count: 1
+    base_value: 500.0
+    diurnal_amplitude: 150.0
+    diurnal_period_hours: 24
+    noise_std: 20.0
+    value_min: 350.0
+    value_max: 1500.0
+    anomaly_rate: 0.01
+    anomaly_magnitude: 400.0

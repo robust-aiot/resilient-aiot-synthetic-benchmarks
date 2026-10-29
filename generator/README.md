@@ -1,0 +1,1 @@
+Synthetic sensor-data generator (seeded, config-driven) — see `generate_sensor_data.py` and `config/sensor_profiles.yaml`. Emits readings and a separate device registry, matching the schema and device/metadata-identity decisions in the reference architecture's `sensor-ingest-pipeline-workflow.md`.

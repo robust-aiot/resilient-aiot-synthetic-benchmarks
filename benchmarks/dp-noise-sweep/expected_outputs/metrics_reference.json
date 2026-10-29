@@ -1,0 +1,39 @@
+{
+  "sweep": {
+    "0.0": {
+      "auc_mean": 0.9191,
+      "auc_std": 0.0075,
+      "n_repetitions": 5
+    },
+    "0.2": {
+      "auc_mean": 0.9192,
+      "auc_std": 0.0097,
+      "n_repetitions": 5
+    },
+    "0.4": {
+      "auc_mean": 0.9183,
+      "auc_std": 0.0117,
+      "n_repetitions": 5
+    },
+    "0.6": {
+      "auc_mean": 0.9163,
+      "auc_std": 0.0138,
+      "n_repetitions": 5
+    },
+    "0.8": {
+      "auc_mean": 0.9128,
+      "auc_std": 0.0163,
+      "n_repetitions": 5
+    },
+    "1.0": {
+      "auc_mean": 0.908,
+      "auc_std": 0.0187,
+      "n_repetitions": 5
+    },
+    "1.2": {
+      "auc_mean": 0.9021,
+      "auc_std": 0.0213,
+      "n_repetitions": 5
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# Toy federated-learning + DP-SGD sweep configuration.
+#
+# All values here are illustrative defaults sized for a fast, small demo
+# -- not a reproduction of any real federated-learning deployment's scale
+# or hyperparameters. Adapt freely.
+
+seed_base: 100          # per-repetition seeds are seed_base + repetition index
+n_repetitions: 5         # independent repetitions per noise_multiplier, for mean/std
+
+clients:
+  n_clients: 5
+  n_features: 4
+  samples_per_client: 60
+  non_iid_shift_scale: 0.6   # how much each client's class means are offset from the global ones -- 0 = IID
+
+held_out:
+  n_samples: 400            # synthetic held-out evaluation set, drawn from the *global* (unshifted) distribution
+
+training:
+  n_rounds: 10
+  local_steps: 5
+  local_learning_rate: 0.2
+  clip_norm: 1.0             # per-client update L2-norm clip bound (DP-SGD style)
+
+sweep:
+  noise_multiplier_grid: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2]

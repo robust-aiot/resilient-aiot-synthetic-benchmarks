@@ -1,0 +1,22 @@
+# Synthetic occlusion-sensitivity saliency benchmark configuration.
+#
+# All values here are illustrative defaults for a small synthetic 2D
+# grid -- not derived from any real image, vision model, or detection
+# event.
+
+seed: 71
+
+grid:
+  size: 20
+  n_samples: 30
+  background_noise_std: 1.0
+  object_amplitude: 5.0
+  object_sigma: 2.0        # spread of the synthetic "object" Gaussian bump
+
+occlusion:
+  patch_size: 4
+  stride: 2
+  baseline_value: 0.0      # value occluded pixels are replaced with
+
+evaluation:
+  hit_tolerance_cells: 2.0  # localization counts as correct within this many grid cells of the true center

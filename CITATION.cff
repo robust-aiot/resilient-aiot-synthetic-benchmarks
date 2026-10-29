@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, generated data, or benchmark demo, please cite it as below."
+type: software
+title: "Resilient and Trustworthy AIoT Systems — Synthetic Benchmarks"
+abstract: >
+  Synthetic-data generator and runnable pipeline benchmark companion
+  to the resilient-aiot-reference-architecture artifact. Contains no
+  real sensor data; see DATA_STATEMENT.md for rationale and scope.
+authors:
+  - family-names: "<YOUR LAST NAME>"
+    given-names: "<YOUR FIRST NAME>"
+    orcid: "https://orcid.org/<YOUR ORCID, TBD>"
+    affiliation: "<YOUR INSTITUTION, TBD>"
+version: "0.1.0"
+date-released: "<YYYY-MM-DD, TBD>"
+license: "MIT"
+repository-code: "<REPOSITORY URL, TBD>"
+url: "<REPOSITORY URL, TBD>"
+# doi: "<DOI, TBD — Zenodo mints this on first tagged release; uncomment and fill in then>"
+preferred-citation:
+  type: article
+  title: "<CITATION: anchor article or kappa title, TBD — update once available>"
+  authors:
+    - family-names: "<YOUR LAST NAME>"
+      given-names: "<YOUR FIRST NAME>"
+      orcid: "https://orcid.org/<YOUR ORCID, TBD>"
+      affiliation: "<YOUR INSTITUTION, TBD>"
+  year: <YEAR, TBD>
+  doi: "<DOI, TBD>"
+  url: "<PUBLICATION URL, TBD>"

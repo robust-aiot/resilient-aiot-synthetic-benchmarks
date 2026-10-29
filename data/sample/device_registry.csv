@@ -1,0 +1,5 @@
+device_id,site_id,friendly_name,metric
+dev-1ec813e35f31,site-A,temperature sensor #1,temperature
+dev-40578194a316,site-A,presence_proxy sensor #1,presence_proxy
+dev-8ae6b3293fbd,site-A,humidity sensor #1,humidity
+dev-90b0069daef8,site-A,co2_proxy sensor #1,co2_proxy

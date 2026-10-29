@@ -1,0 +1,45 @@
+# GitOps reconciliation-latency / fault-recovery / blast-radius simulation.
+#
+# This is a discrete-event Monte Carlo simulation, not a real GitOps
+# controller or real cluster. Distribution shapes and parameters are
+# illustrative defaults chosen to produce plausible-looking curves --
+# not measurements from any real deployment. Cluster labels are generic
+# placeholders (cluster-A/B/C), not real names.
+
+seed: 11
+
+clusters:
+  n_clusters: 3
+  cluster_labels: ["cluster-A", "cluster-B", "cluster-C"]
+
+reconciliation:
+  poll_interval_seconds: 60
+  n_changes_per_cluster: 200
+  # Network/apply latency modeled as lognormal(mu, sigma) in log-seconds,
+  # i.e. median latency ~= exp(mu) seconds.
+  network_latency_lognormal_mu: 0.5
+  network_latency_lognormal_sigma: 0.4
+  apply_time_uniform_low_seconds: 0.2
+  apply_time_uniform_high_seconds: 2.0
+
+faults:
+  fault_types:
+    node-restart:
+      count_per_cluster: 5
+      recovery_time_lognormal_mu: 3.4     # median ~= exp(3.4) =~ 30s
+      recovery_time_lognormal_sigma: 0.3
+    state-corruption:
+      count_per_cluster: 2
+      recovery_time_lognormal_mu: 5.5     # median ~= exp(5.5) =~ 245s
+      recovery_time_lognormal_sigma: 0.4
+    network-partition:
+      count_per_cluster: 3
+      recovery_time_lognormal_mu: 4.5     # median ~= exp(4.5) =~ 90s
+      recovery_time_lognormal_sigma: 0.35
+
+# Blast-radius comparison: probability that a fault on one cluster also
+# affects each OTHER cluster, under two illustrative isolation designs.
+blast_radius:
+  designs:
+    isolated_per_cluster_scoping: 0.02   # e.g. per-cluster keys/prefixes/credentials
+    shared_scoping: 0.30                  # e.g. one shared key/bucket/credential across clusters

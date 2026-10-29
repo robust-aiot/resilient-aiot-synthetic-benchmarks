@@ -1,0 +1,8 @@
+# Runtime dependencies for the generator, demo notebook, and scripts.
+numpy>=1.24
+pandas>=2.0
+PyYAML>=6.0
+matplotlib>=3.7
+
+# Only needed to run notebooks/run_pipeline_demo.ipynb interactively.
+jupyter>=1.0

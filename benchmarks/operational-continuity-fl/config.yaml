@@ -1,0 +1,28 @@
+# Toy federated-learning operational-continuity simulation configuration.
+#
+# All values here are illustrative defaults sized for a fast, small demo
+# -- not a reproduction of any real federated-learning deployment's
+# scale, client count, or fault rates.
+
+seed_base: 200          # per-repetition seeds are seed_base + repetition index
+n_repetitions: 5
+
+clients:
+  n_clients: 6
+  n_features: 4
+  samples_per_client: 60
+  non_iid_shift_scale: 0.6
+
+held_out:
+  n_samples: 400
+
+training:
+  n_rounds: 20
+  local_steps: 5
+  local_learning_rate: 0.2
+  min_quorum: 3            # a round is skipped (global model unchanged) if fewer clients respond than this
+
+fault:
+  base_dropout_rate: 0.15         # per-client, per-round probability of being unavailable
+  severe_fault_every_n_rounds: 7  # every Nth round is a "severe" fault event
+  severe_fault_dropout_rate: 0.7  # elevated per-client dropout probability during a severe-fault round

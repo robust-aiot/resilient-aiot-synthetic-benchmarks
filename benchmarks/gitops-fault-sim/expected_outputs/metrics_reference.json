@@ -1,0 +1,32 @@
+{
+  "blast_radius_other_clusters_affected": {
+    "isolated_per_cluster_scoping": 0.0333,
+    "shared_scoping": 0.5333
+  },
+  "reconciliation_latency_seconds": {
+    "mean": 31.556,
+    "n_samples": 600,
+    "p50": 30.849,
+    "p95": 58.744
+  },
+  "rto_seconds_by_fault_type": {
+    "network-partition": {
+      "mean": 95.09,
+      "n_samples": 9,
+      "p50": 87.107,
+      "p95": 132.594
+    },
+    "node-restart": {
+      "mean": 32.258,
+      "n_samples": 15,
+      "p50": 30.927,
+      "p95": 47.84
+    },
+    "state-corruption": {
+      "mean": 225.551,
+      "n_samples": 6,
+      "p50": 228.785,
+      "p95": 300.268
+    }
+  }
+}

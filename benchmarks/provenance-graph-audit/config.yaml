@@ -1,0 +1,22 @@
+# Synthetic provenance-graph completeness audit configuration.
+#
+# All counts and rates here are illustrative defaults, not a reproduction
+# of any real system's provenance graph scale or completeness numbers.
+
+seed: 23
+
+graph:
+  n_checkpoints: 20     # a simple linear checkpoint lineage (each derived_from the previous)
+  n_devices: 6
+  n_events: 1000         # synthetic inference events, each claiming to have used one checkpoint
+
+# Fraction of events that carry a checkpoint hash claim at all (the rest
+# are "unlinked" -- e.g. produced by a code path that predates or skips
+# provenance logging).
+link_completeness_rate: 0.92
+
+# Of the events that DO carry a claim, the fraction whose recorded hash
+# has been corrupted/tampered relative to the checkpoint's real content
+# hash -- these should be flagged as "mismatched" by the audit, not
+# silently accepted.
+corruption_rate: 0.03

@@ -1,0 +1,16 @@
+{
+  "key_isolation": {
+    "n_pairs_tested": 300,
+    "n_successful_cross_decryptions": 0
+  },
+  "manifest_audit": {
+    "leaked_manifest_ids": [
+      "manifest-0114",
+      "manifest-0256"
+    ],
+    "n_credential_bearing": 143,
+    "n_manifests": 400,
+    "n_plaintext_leaks": 2,
+    "policy_coverage_rate": 0.986
+  }
+}

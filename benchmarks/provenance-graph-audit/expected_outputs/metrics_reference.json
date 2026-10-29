@@ -1,0 +1,9 @@
+{
+  "linked": 898,
+  "linked_rate": 0.898,
+  "mismatched": 24,
+  "mismatched_rate": 0.024,
+  "total_events": 1000,
+  "unlinked": 78,
+  "unlinked_rate": 0.078
+}

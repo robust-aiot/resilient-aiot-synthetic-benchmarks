@@ -1,0 +1,39 @@
+{
+  "anomaly_rate_observed": 0.005208,
+  "per_metric": {
+    "co2_proxy": {
+      "anomaly_count": 0,
+      "count": 96,
+      "max": 677.94,
+      "mean": 501.4205,
+      "min": 350.0,
+      "std": 104.1406
+    },
+    "humidity": {
+      "anomaly_count": 1,
+      "count": 96,
+      "max": 56.467,
+      "mean": 44.9031,
+      "min": 18.303,
+      "std": 6.5247
+    },
+    "presence_proxy": {
+      "anomaly_count": 1,
+      "count": 96,
+      "max": 0.646,
+      "mean": 0.3083,
+      "min": 0.0,
+      "std": 0.2164
+    },
+    "temperature": {
+      "anomaly_count": 0,
+      "count": 96,
+      "max": 23.49,
+      "mean": 20.9931,
+      "min": 18.634,
+      "std": 1.4673
+    }
+  },
+  "total_anomalies": 2,
+  "total_rows": 384
+}

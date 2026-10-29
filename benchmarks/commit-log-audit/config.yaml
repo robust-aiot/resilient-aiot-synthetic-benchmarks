@@ -1,0 +1,28 @@
+# Synthetic commit-log / state-transition audit configuration.
+#
+# All counts and rates here are illustrative defaults, not a reproduction
+# of any real GitOps deployment's commit-log audit numbers. Cluster
+# labels are generic placeholders (cluster-A/B/C), not real names.
+
+seed: 31
+
+clusters:
+  n_clusters: 3
+  cluster_labels: ["cluster-A", "cluster-B", "cluster-C"]
+
+# Simulated audit window and transition volume.
+n_transitions: 900
+
+# Fraction of state transitions that went through the declared GitOps
+# path (reconciler-applied, carrying a commit reference) vs. a manual,
+# out-of-band change (e.g. kubectl apply directly against the live
+# cluster) that bypasses the commit log entirely.
+gitops_path_rate: 0.94
+
+# Of the transitions that DID go through the GitOps path, the fraction
+# whose commit reference is nonetheless missing/unresolvable (e.g. a
+# squashed or rebased history entry) -- these still count as unattributed.
+missing_commit_ref_rate: 0.02
+
+tamper_test:
+  tamper_at_index: 401   # arbitrary fixed index for a reproducible test

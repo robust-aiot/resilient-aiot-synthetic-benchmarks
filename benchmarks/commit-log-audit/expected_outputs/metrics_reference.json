@@ -1,0 +1,18 @@
+{
+  "attribution": {
+    "attributed": 842,
+    "attributed_rate": 0.9356,
+    "total_transitions": 900,
+    "unattributed": 58,
+    "unattributed_breakdown": {
+      "manual_out_of_band": 43,
+      "missing_commit_ref": 15
+    },
+    "unattributed_rate": 0.0644
+  },
+  "tamper_evidence": {
+    "clean_chain_problem_count": 0,
+    "first_flagged_seq": 402,
+    "tamper_injected_at_index": 401
+  }
+}
