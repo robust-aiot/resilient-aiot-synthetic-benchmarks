@@ -1,11 +1,33 @@
 # resilient-aiot-synthetic-benchmarks
 
+Synthetic data generator and benchmark suite for evaluating resilient and trustworthy AIoT systems. Contains synthetic data only; no real sensor data.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 > **Licensing note:** This repository mixes two license domains. All
 > **code** (generator, pipeline demo, scripts) is licensed under the
-> **MIT License** (see `LICENSE`). All **generated data and any
-> included model checkpoints** are licensed under **CC BY 4.0** (see
-> `LICENSE-DATA`). Read `DATA_STATEMENT.md` before reusing anything in
-> `data/` or `models/`.
+> **Apache License 2.0** (see `LICENSE`). All **generated data,
+> documentation and any included model checkpoints** are licensed under
+> **CC BY 4.0** (see `LICENSE-DATA`). Read `DATA_STATEMENT.md` before
+> reusing anything in `data/` or `models/`.
+
+## Cite this
+
+Please cite the archived release, not the repository URL:
+
+> A. Klemetti, "resilient-aiot-synthetic-benchmarks," v1.0.0, Zenodo, 2026.
+> doi:10.5281/zenodo.XXXXXXX
+
+GitHub's "Cite this repository" button reads `CITATION.cff`.
+
+## Relation to the articles
+
+This repository supports the following article(s):
+
+- TODO: title, journal, DOI (or preprint DOI while under review)
+
+The results in the article were produced with release `v1.0.0`.
 
 ## What this is
 
@@ -96,35 +118,73 @@ what it leaves out.
 
 This repository intentionally contains **no** deployable manifests,
 real IPs/hostnames, vendor names, or personal/institutional
-attribution beyond the placeholders in `CITATION.cff`. Architectural
+attribution beyond the author metadata in `CITATION.cff`. Architectural
 decisions and trade-offs (why a given pipeline stage exists, what
 alternatives were considered) are documented in the companion
 reference-architecture artifact, not duplicated here.
 
-## Getting started
+## Reproducing the results
 
-```
-pip install -r requirements.txt
-jupyter notebook notebooks/run_pipeline_demo.ipynb
-```
+1. Requirements: a recent Python 3 (the code uses `X | Y` type
+   annotations); no special hardware. All benchmarks run on a laptop CPU in
+   seconds.
+2. Install: `pip install -r requirements.txt` (`jupyter` is only needed
+   for the notebook).
+3. Run:
 
-Or headlessly:
+   ```
+   python scripts/reproduce_figures.py
 
-```
-python scripts/reproduce_figures.py
+   # and/or run any/all of the standalone benchmarks:
+   for d in benchmarks/*/; do python "${d}run.py"; done
+   ```
 
-# and/or run any/all of the standalone benchmarks:
-for d in benchmarks/*/; do python "${d}run.py"; done
-```
+   Or interactively: `jupyter notebook notebooks/run_pipeline_demo.ipynb`.
+4. Expected output: each script prints `PASS` when its computed metrics
+   match the checked-in `metrics_reference.json` within tolerance. The
+   reference metrics and figures are in `expected_outputs/` (pipeline
+   demo) and `benchmarks/*/expected_outputs/` (benchmarks). Running the
+   scripts regenerates the figure PNGs in place; the metrics are what is
+   compared, and the PNG bytes can differ between matplotlib versions.
 
-## Citation
+Tested with: Python 3.15.1, numpy 2.5.4, pandas 3.1.0, PyYAML 6.0.3,
+matplotlib 3.11.2 (macOS, arm64), where `scripts/reproduce_figures.py`
+and all eight benchmarks report `PASS`.
 
-See `CITATION.cff`. If you use this generator, sample data, or demo
-pipeline, please cite it — a Zenodo DOI will be added there on first
-tagged release.
+## Data
+
+All data is synthetic and produced by the generator in this repository. No
+real sensor data is included. The generator seed is `42`
+(`generator/config/sensor_profiles.yaml`); each benchmark's seed is in its
+`config.yaml` (`seed`, or `seed_base` for the repeated-run benchmarks).
+See `DATA_STATEMENT.md`.
+
+## License
+
+- Code: Apache-2.0 (see `LICENSE`)
+- Data and documentation: CC BY 4.0 (see `LICENSE-DATA`)
+
+## Author and contact
+
+- Aarne Klemetti, ORCID [0000-0001-7806-6585](https://orcid.org/0000-0001-7806-6585)
+- Contact: TODO (permanent, non-institutional email)
+
+## Acknowledgements and AI assistance
+
+Parts of this repository (code, tests and documentation) were developed with
+the assistance of Claude (Anthropic), including Claude Code, used as a coding
+and writing assistant (model versions: TODO). The author reviewed, tested and
+edited all AI-assisted output and is solely responsible for the content,
+correctness and licensing of this repository. Claude is not an author.
+
+Thanks to TODO for review feedback.
+
+## Changelog
+
+See `CHANGELOG.md`.
 
 ## Status
 
 Early-stage public research artifact. Interfaces (schema, config
-format, notebook structure) may change without notice until a tagged
-release.
+format, notebook structure) may change without notice between tagged
+releases.

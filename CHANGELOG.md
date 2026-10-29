@@ -1,0 +1,16 @@
+# Changelog
+
+All notable changes to this project are documented here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and versions follow [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [1.0.0] - YYYY-MM-DD
+
+### Added
+- First public release, archived on Zenodo (doi:10.5281/zenodo.XXXXXXX).
+- State used for: TODO article title (submitted YYYY-MM).
+
+[Unreleased]: https://github.com/robust-aiot/resilient-aiot-synthetic-benchmarks/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/robust-aiot/resilient-aiot-synthetic-benchmarks/releases/tag/v1.0.0

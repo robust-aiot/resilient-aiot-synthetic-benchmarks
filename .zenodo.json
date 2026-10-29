@@ -1,0 +1,27 @@
+{
+  "title": "resilient-aiot-synthetic-benchmarks",
+  "upload_type": "software",
+  "description": "Synthetic data generator and benchmark suite for evaluating resilient and trustworthy AIoT systems. Contains synthetic data only; no real sensor data.",
+  "creators": [
+    {
+      "name": "Klemetti, Aarne",
+      "orcid": "0000-0001-7806-6585"
+    }
+  ],
+  "license": "apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "AIoT",
+    "synthetic data",
+    "benchmarks",
+    "edge computing",
+    "trustworthy AI"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/robust-aiot/resilient-aiot-synthetic-benchmarks/tree/v1.0.0",
+      "scheme": "url"
+    }
+  ]
+}

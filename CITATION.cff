@@ -1,30 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this software, generated data, or benchmark demo, please cite it as below."
+message: "If you use this software, please cite it using the metadata from this file."
 type: software
-title: "Resilient and Trustworthy AIoT Systems — Synthetic Benchmarks"
-abstract: >
-  Synthetic-data generator and runnable pipeline benchmark companion
-  to the resilient-aiot-reference-architecture artifact. Contains no
-  real sensor data; see DATA_STATEMENT.md for rationale and scope.
+title: "resilient-aiot-synthetic-benchmarks"
+abstract: >-
+  Synthetic data generator and benchmark suite for evaluating resilient and trustworthy AIoT systems. Contains synthetic data only; no real sensor data.
+version: 1.0.0                      # TODO: must match the release tag
+date-released: "YYYY-MM-DD"         # TODO: release date
+doi: 10.5281/zenodo.XXXXXXX         # TODO: version DOI reserved in Zenodo
+license: Apache-2.0
+repository-code: "https://github.com/robust-aiot/resilient-aiot-synthetic-benchmarks"
+keywords:
+  - AIoT
+  - synthetic data
+  - benchmarks
+  - edge computing
+  - trustworthy AI
 authors:
-  - family-names: "<YOUR LAST NAME>"
-    given-names: "<YOUR FIRST NAME>"
-    orcid: "https://orcid.org/<YOUR ORCID, TBD>"
-    affiliation: "<YOUR INSTITUTION, TBD>"
-version: "0.1.0"
-date-released: "<YYYY-MM-DD, TBD>"
-license: "MIT"
-repository-code: "<REPOSITORY URL, TBD>"
-url: "<REPOSITORY URL, TBD>"
-# doi: "<DOI, TBD — Zenodo mints this on first tagged release; uncomment and fill in then>"
-preferred-citation:
-  type: article
-  title: "<CITATION: anchor article or kappa title, TBD — update once available>"
-  authors:
-    - family-names: "<YOUR LAST NAME>"
-      given-names: "<YOUR FIRST NAME>"
-      orcid: "https://orcid.org/<YOUR ORCID, TBD>"
-      affiliation: "<YOUR INSTITUTION, TBD>"
-  year: <YEAR, TBD>
-  doi: "<DOI, TBD>"
-  url: "<PUBLICATION URL, TBD>"
+  - family-names: Klemetti
+    given-names: Aarne
+    orcid: "https://orcid.org/0000-0001-7806-6585"
+# TODO: add a preferred-citation block for the anchor article once it has a DOI.
