@@ -167,7 +167,7 @@ See `DATA_STATEMENT.md`.
 ## Author and contact
 
 - Aarne Klemetti, ORCID [0000-0001-7806-6585](https://orcid.org/0000-0001-7806-6585)
-- Contact: TODO (permanent, non-institutional email)
+- Contact: aarne.klemetti@icloud.com
 
 ## Acknowledgements and AI assistance
 
