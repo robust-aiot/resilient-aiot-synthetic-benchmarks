@@ -2,7 +2,7 @@
 
 Synthetic data generator and benchmark suite for evaluating resilient and trustworthy AIoT systems. Contains synthetic data only; no real sensor data.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23776815.svg)](https://doi.org/10.5281/zenodo.23776815)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 > **Licensing note:** This repository mixes two license domains. All
@@ -17,7 +17,7 @@ Synthetic data generator and benchmark suite for evaluating resilient and trustw
 Please cite the archived release, not the repository URL:
 
 > A. Klemetti, "resilient-aiot-synthetic-benchmarks," v1.0.0, Zenodo, 2026.
-> doi:10.5281/zenodo.XXXXXXX
+> doi:10.5281/zenodo.23776815
 
 GitHub's "Cite this repository" button reads `CITATION.cff`.
 
