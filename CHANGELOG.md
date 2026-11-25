@@ -6,11 +6,11 @@ and versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-## [1.0.0] - YYYY-MM-DD
+## [1.0.0] - 2027-11-01
 
 ### Added
 - First public release, archived on Zenodo (doi:10.5281/zenodo.23776815).
-- State used for: TODO article title (submitted YYYY-MM).
+- Release used by the dissertation articles (arXiv preprints; identifiers listed in the README).
 
 [Unreleased]: https://github.com/robust-aiot/resilient-aiot-synthetic-benchmarks/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/robust-aiot/resilient-aiot-synthetic-benchmarks/releases/tag/v1.0.0

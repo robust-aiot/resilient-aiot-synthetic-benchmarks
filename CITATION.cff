@@ -4,9 +4,9 @@ type: software
 title: "resilient-aiot-synthetic-benchmarks"
 abstract: >-
   Synthetic data generator and benchmark suite for evaluating resilient and trustworthy AIoT systems. Contains synthetic data only; no real sensor data.
-version: 1.0.0                      # TODO: must match the release tag
-date-released: "YYYY-MM-DD"         # TODO: release date
-doi: 10.5281/zenodo.23776815         # TODO: version DOI reserved in Zenodo
+version: 1.0.0
+date-released: "2027-11-01"
+doi: 10.5281/zenodo.23776815
 license: Apache-2.0
 repository-code: "https://github.com/robust-aiot/resilient-aiot-synthetic-benchmarks"
 keywords:
@@ -19,4 +19,3 @@ authors:
   - family-names: Klemetti
     given-names: Aarne
     orcid: "https://orcid.org/0000-0001-7806-6585"
-# TODO: add a preferred-citation block for the anchor article once it has a DOI.
