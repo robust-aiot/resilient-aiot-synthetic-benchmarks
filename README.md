@@ -27,7 +27,8 @@ This repository supports the following article(s):
 
 - The four articles of the dissertation "Resilient and Trustworthy AIoT Systems" (arXiv preprints; identifiers will be added here once posted).
 
-The results in the article were produced with release `v1.0.0`.
+Release `v1.0.0` accompanies these articles. It is a generalised companion
+and was not used to produce their reported measurements.
 
 ## What this is
 
