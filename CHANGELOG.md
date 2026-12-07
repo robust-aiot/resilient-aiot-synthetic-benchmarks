@@ -6,7 +6,7 @@ and versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-## [1.0.0] - 2027-11-01
+## [1.0.0] - 2026-12-07
 
 ### Added
 - First public release, archived on Zenodo (doi:10.5281/zenodo.23776815).

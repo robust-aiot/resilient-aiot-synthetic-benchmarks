@@ -5,7 +5,7 @@ title: "resilient-aiot-synthetic-benchmarks"
 abstract: >-
   Synthetic data generator and benchmark suite for evaluating resilient and trustworthy AIoT systems. Contains synthetic data only; no real sensor data.
 version: 1.0.0
-date-released: "2027-11-01"
+date-released: "2026-12-07"
 doi: 10.5281/zenodo.23776815
 license: Apache-2.0
 repository-code: "https://github.com/robust-aiot/resilient-aiot-synthetic-benchmarks"

@@ -16,7 +16,7 @@ Synthetic data generator and benchmark suite for evaluating resilient and trustw
 
 Please cite the archived release, not the repository URL:
 
-> A. Klemetti, "resilient-aiot-synthetic-benchmarks," v1.0.0, Zenodo, 2027.
+> A. Klemetti, "resilient-aiot-synthetic-benchmarks," v1.0.0, Zenodo, 2026.
 > doi:10.5281/zenodo.23776815
 
 GitHub's "Cite this repository" button reads `CITATION.cff`.
