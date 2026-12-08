@@ -162,6 +162,8 @@ See `DATA_STATEMENT.md`.
 
 ## License
 
+Copyright 2026 Aarne Klemetti (see [`NOTICE`](NOTICE)).
+
 - Code: Apache-2.0 (see `LICENSE`)
 - Data and documentation: CC BY 4.0 (see `LICENSE-DATA`)
 
